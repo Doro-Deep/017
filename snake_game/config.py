@@ -5,8 +5,6 @@
 
 import pygame
 
-pygame.init()
-
 # ==================== 屏幕配置 ====================
 SCREEN_WIDTH = 800          # 屏幕宽度
 SCREEN_HEIGHT = 600         # 屏幕高度

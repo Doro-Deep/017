@@ -5,7 +5,7 @@
 
 import pygame
 from config import (
-    SCREEN_WIDTH, SCREEN_HEIGHT,
+    SCREEN_WIDTH, SCREEN_HEIGHT, BLOCK_SIZE,
     WHITE, BLACK, GREEN, RED, BLUE, GRAY, DARK_GRAY, YELLOW, LIGHT_BLUE,
     title_font, menu_font, score_font, game_over_font, button_font
 )
@@ -160,7 +160,6 @@ class UIManager:
             pygame.draw.line(screen, color, (0, y), (SCREEN_WIDTH, y))
         
         # 绘制网格线
-        from config import BLOCK_SIZE
         for x in range(0, SCREEN_WIDTH, BLOCK_SIZE):
             pygame.draw.line(screen, (30, 30, 60), (x, 0), (x, SCREEN_HEIGHT))
         for y in range(0, SCREEN_HEIGHT, BLOCK_SIZE):

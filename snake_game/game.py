@@ -74,8 +74,8 @@ class Game:
         # 创建蛇对象
         self.snake = Snake()
         
-        # 创建食物对象（初始时蛇还没移动，所以传入None）
-        self.food = Food()
+        # 创建食物对象（传入蛇的身体，确保食物不会生成在蛇身上）
+        self.food = Food(self.snake.body)
         
         # 重置分数和速度
         self.score = 0
